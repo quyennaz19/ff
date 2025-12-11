@@ -1,0 +1,28 @@
+/* src/pages/Auth.css */
+.auth-container {
+  display: flex; justify-content: center; align-items: center;
+  height: 100vh; background-color: #f0f2f5;
+}
+
+.auth-form {
+  background: white; padding: 30px; border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1); width: 100%; max-width: 400px;
+}
+
+.auth-form h2 { text-align: center; margin-bottom: 20px; color: #333; }
+
+.form-group { margin-bottom: 15px; }
+
+.form-group input {
+  width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px; font-size: 16px;
+}
+
+.auth-button {
+  width: 100%; padding: 12px; background-color: #0073ea; color: white;
+  border: none; border-radius: 5px; font-size: 16px; cursor: pointer; font-weight: bold;
+}
+.auth-button:hover { background-color: #0060b9; }
+
+.auth-link {
+  display: block; text-align: center; margin-top: 15px; color: #0073ea; text-decoration: none;
+}

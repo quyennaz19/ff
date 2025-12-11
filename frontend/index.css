@@ -1,0 +1,10 @@
+/* src/index.css */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { 
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; 
+  background-color: #f5f6f8; 
+  height: 100vh; width: 100vw; overflow: hidden;
+}
+/* Reset input/button */
+input { outline: none; }
+button { cursor: pointer; }

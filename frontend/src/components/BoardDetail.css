@@ -1,0 +1,35 @@
+/* src/components/BoardDetail.css */
+.main-content { flex: 1; display: flex; flex-direction: column; background: white; height: 100%; }
+.header {
+  height: 60px; border-bottom: 1px solid #e1e1e1; display: flex; align-items: center; 
+  padding: 0 30px; font-size: 1.5rem; font-weight: 600; color: #333;
+}
+.page-content { padding: 30px; overflow-y: auto; flex: 1; background: #f5f6f8; }
+
+/* Input tạo task */
+.add-task-container { display: flex; gap: 10px; margin-bottom: 20px; }
+.task-input { 
+  flex: 1; max-width: 400px; padding: 10px; border: 1px solid #ddd; border-radius: 4px; 
+}
+.add-btn {
+  padding: 10px 20px; background: #0073ea; color: white; border: none; border-radius: 4px;
+}
+.add-btn:hover { background: #0060b9; }
+
+/* Task List */
+.task-item {
+  background: white; padding: 15px; margin-bottom: 10px; border-radius: 6px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1); display: flex; justify-content: space-between; align-items: center;
+  border-left: 6px solid #ff9900; /* Default Todo color */
+  transition: transform 0.1s;
+}
+.task-item:hover { transform: translateX(2px); }
+
+.task-item.done { 
+  border-left-color: #00c875; 
+  text-decoration: line-through; color: #aaa; 
+}
+
+.status-btn {
+  padding: 6px 12px; border-radius: 20px; color: white; font-size: 0.85rem; border: none; min-width: 80px;
+}
